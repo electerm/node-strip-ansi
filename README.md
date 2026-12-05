@@ -4,8 +4,6 @@
 
 A port for [strip-ansi](https://github.com/chalk/strip-ansi) to work with nodejs env, so user can use `require` to use it
 
-[Electerm documentation](https://docs.electerm.org)
-
 ## Use
 
 ```bash
